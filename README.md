@@ -1,4 +1,4 @@
-# Captain Framework
+# Solo Dev Agentic Engineering
 
 A way of working with AI coding agents for solo founders who are not engineers.
 
