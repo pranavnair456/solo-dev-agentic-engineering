@@ -63,7 +63,7 @@ You need Git, a coding agent such as Claude Code or Codex, and a terminal that r
 
 1. Copy the framework files to your computer.
    ```sh
-   git clone https://github.com/pranavnair456/captain-framework.git ~/framework
+   git clone https://github.com/pranavnair456/solo-dev-agentic-engineering.git ~/framework
    ```
 2. Link the skills so your agent can load them. For Claude Code:
    ```sh
